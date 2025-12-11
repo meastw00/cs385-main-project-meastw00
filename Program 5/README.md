@@ -3,6 +3,4 @@
 List of contributions:
 Michael: Everything
 
-Video of gameplay in game demonstration
-
-Current build of game in 80% completed game
+2 stages completed, 1-1 and 1-2

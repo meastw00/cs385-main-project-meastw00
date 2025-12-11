@@ -1,3 +1,8 @@
+# Common video file types
+*.mp4
+*.mov
+*.webm
+
 # Godot 4+ specific ignores
 .godot/
 .nomedia
