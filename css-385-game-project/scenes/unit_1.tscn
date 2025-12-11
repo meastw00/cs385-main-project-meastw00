@@ -155,7 +155,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_uf40k"]
-radius = 14.0
+radius = 8.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ursm7"]
 radius = 128.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=4 uid="uid://b5lsqemdfhsgt"]
+[gd_scene load_steps=15 format=4 uid="uid://b5lsqemdfhsgt"]
 
 [ext_resource type="Script" uid="uid://b12wohumfgoit" path="res://scripts/level_script.gd" id="1_5xbjy"]
 [ext_resource type="Texture2D" uid="uid://cxw730c1xag6h" path="res://assets/sprites/Color Palette.png" id="1_014kd"]
@@ -10,6 +10,18 @@
 [ext_resource type="PackedScene" uid="uid://cnlug8d8olib1" path="res://scenes/base.tscn" id="5_4nkto"]
 
 [sub_resource type="NavigationPolygon" id="NavigationPolygon_fcfvj"]
+vertices = PackedVector2Array(8, 8, -8, 8, -8, -8, 8, -8)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_15mv3"]
+vertices = PackedVector2Array(8, 8, -8, 8, -8, -8, 8, -8)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_e3sih"]
 vertices = PackedVector2Array(8, 8, -8, 8, -8, -8, 8, -8)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)])
@@ -56,6 +68,7 @@ texture = ExtResource("1_014kd")
 4:4/0 = 0
 5:4/0 = 0
 0:5/0 = 0
+0:5/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_15mv3")
 1:5/0 = 0
 2:5/0 = 0
 3:5/0 = 0
@@ -106,6 +119,7 @@ texture = ExtResource("1_014kd")
 5:12/0 = 0
 0:13/0 = 0
 1:13/0 = 0
+1:13/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_e3sih")
 2:13/0 = 0
 3:13/0 = 0
 4:13/0 = 0
